@@ -1,0 +1,7 @@
+[soe][BassEnhancer#0]
+amount=3.8
+floor=10
+harmonics=7.5
+inputGain=-5.1
+outputGain=-1.7
+scope=180

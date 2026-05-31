@@ -1,0 +1,35 @@
+* {
+    background-image: none;
+    font-family: "JetBrainsMono Nerd Font", "FiraCode Nerd Font", monospace;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+window {
+    background-color: rgba(26, 26, 26, 0.9);
+}
+
+button {
+    color: #d4d4d4;
+    background-color: #333333;
+    border: 2px solid #555555;
+    border-radius: 12px;
+    margin: 20px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 25%;
+    transition: box-shadow 0.2s ease-in-out, background-color 0.2s ease-in-out, border 0.2s ease-in-out;
+}
+
+button:hover {
+    background-color: #555555;
+    color: #ffffff;
+    border: 2px solid #aaaaaa;
+}
+
+button:focus {
+    background-color: #555555;
+    color: #ffffff;
+    border: 2px solid #aaaaaa;
+}
+

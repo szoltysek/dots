@@ -1,0 +1,103 @@
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "FiraCode Nerd Font", monospace;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+window#waybar {
+    background-color: rgba(20, 20, 22, 0.90);
+    color: #e5e5e5;
+    transition-property: background-color;
+    transition-duration: .5s;
+}
+
+#workspaces,
+#clock,
+#custom-mako,
+#custom-gamemode,
+#tray,
+#network,
+#bluetooth,
+#pulseaudio,
+#battery {
+    padding: 0 8px;
+    margin: 2px 3px;
+    background-color: #262626;
+    border-radius: 6px;
+}
+
+#workspaces button {
+    padding: 0 5px;
+    color: #7a7a7a;
+    background: transparent;
+}
+
+#workspaces button:hover {
+    box-shadow: inherit;
+    text-shadow: inherit;
+    color: #e8d8c1;
+}
+
+#workspaces button.active {
+    color: #e8d8c1;
+}
+
+#clock {
+    color: #e8d8c1;
+}
+
+#custom-mako {
+    color: #b0a493;
+}
+
+#custom-gamemode {
+    color: #e8d8c1;
+    background-color: #2b2b2b;
+}
+
+#tray {
+    background-color: #232325;
+}
+
+#network {
+    color: #d4d4d4;
+}
+
+#bluetooth {
+    color: #b0a493;
+}
+
+#pulseaudio {
+    color: #d4d4d4;
+}
+
+#pulseaudio.muted {
+    color: #ff6b6b;
+}
+
+#battery {
+    color: #d4d4d4;
+}
+
+#battery.charging, #battery.plugged {
+    color: #4ade80;
+}
+
+#battery.critical:not(.charging) {
+    background-color: #ff6b6b;
+    color: #ffffff;
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+@keyframes blink {
+    to {
+        background-color: #ffffff;
+        color: #ff6b6b;
+    }
+}

@@ -1,0 +1,83 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 26,
+    "spacing": 2,
+    "modules-left": [
+        "hyprland/workspaces"
+    ],
+    "modules-center": [
+        "clock",
+        "custom/mako"
+    ],
+    "modules-right": [
+        "custom/gamemode",
+        "tray",
+        "network",
+        "bluetooth",
+        "pulseaudio",
+        "battery"
+    ],
+    "hyprland/workspaces": {
+        "format": "{icon}",
+        "on-click": "activate",
+        "format-icons": {
+            "default": "",
+            "active": "",
+            "urgent": ""
+        }
+    },
+    "clock": {
+        "format": "  {:%H:%M  |    %d %b}",
+        "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
+    },
+    "custom/mako": {
+        "format": " ",
+        "on-click": "makoctl mode -t dnd",
+        "tooltip": true,
+        "tooltip-format": "Toggle Do Not Disturb"
+    },
+    "custom/gamemode": {
+        "format": "   ",
+        "on-click": "hyprctl keyword animations:enabled 0; hyprctl keyword decoration:drop_shadow 0; hyprctl keyword decoration:blur:enabled 0; hyprctl keyword general:gaps_in 0; hyprctl keyword general:gaps_out 0; hyprctl keyword decoration:rounding 0",
+        "on-click-right": "hyprctl reload",
+        "tooltip": true,
+        "tooltip-format": "Left click: gamemode ON (Disables eye-candy)\nRight click: gamemode OFF (Reloads config)"
+    },
+    "tray": {
+        "icon-size": 15,
+        "spacing": 8
+    },
+    "network": {
+        "format-wifi": "  {signalStrength}%",
+        "format-ethernet": "󰈀  eth0",
+        "format-disconnected": "⚠  Disconnected",
+        "tooltip-format": "{essid} - {ifname} via {gwaddr}"
+    },
+    "bluetooth": {
+        "format": " {status}",
+        "format-connected": " {device_alias}",
+        "format-connected-battery": " {device_alias} {device_battery_percentage}%",
+        "tooltip-format": "{controller_alias}\t{controller_address}\n\n{num_connections} connected",
+        "tooltip-format-connected": "{controller_alias}\t{controller_address}\n\n{num_connections} connected\n\n{device_enumerate}",
+        "on-click": "blueman-manager"
+    },
+    "pulseaudio": {
+        "format": "{icon}  {volume}%",
+        "format-muted": " Muted",
+        "format-icons": {
+            "default": ["", "", ""]
+        },
+        "on-click": "pavucontrol"
+    },
+    "battery": {
+        "states": {
+            "warning": 30,
+            "critical": 15
+        },
+        "format": "{icon}  {capacity}%",
+        "format-charging": "  {capacity}%",
+        "format-plugged": "  {capacity}%",
+        "format-icons": ["", "", "", "", ""]
+    }
+}

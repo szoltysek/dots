@@ -1,0 +1,10 @@
+[manager]
+cwd = { fg = "#e8d8c1" }
+hovered = { bg = "#b0a493", fg = "#1a1a1a" }
+border_symbol = "│"
+border_style = { fg = "#e8d8c1" }
+
+[status]
+separator_open = ""
+separator_close = ""
+separator_style = { fg = "#b0a493", bg = "#b0a493" }

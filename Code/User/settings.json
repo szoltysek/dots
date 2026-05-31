@@ -1,0 +1,54 @@
+{
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "editor.fontFamily": "FiraCode Nerd Font, monospace",
+    "editor.fontLigatures": true,
+    "terminal.integrated.fontFamily": "FiraCode Nerd Font",
+    "window.titleBarStyle": "custom",
+
+    "editor.cursorBlinking": "expand",
+    "editor.cursorSmoothCaretAnimation": "on",
+    "editor.smoothScrolling": true,
+    "workbench.list.smoothScrolling": true,
+    "editor.guides.bracketPairsAnimation": "active",
+
+    "workbench.iconTheme": "material-icon-theme",
+    "editor.minimap.enabled": false,
+    "editor.scrollbar.horizontal": "hidden",
+    "workbench.activityBar.location": "default",
+    "window.menuBarVisibility": "toggle",
+    
+    "errorLens.fontStyle": "italic",
+    "errorLens.fontSize": "11px",
+    "errorLens.margin": "3ch",
+    
+    "workbench.colorCustomizations": {
+        "editor.background": "#1a1a1a",
+        "sideBar.background": "#141414",
+        "sideBar.border": "#262626",
+        "activityBar.background": "#141414",
+        "activityBar.border": "#262626",
+        
+        "activityBar.foreground": "#e8d8c1",
+        "activityBar.inactiveForeground": "#b0a493",
+        "editorCursor.foreground": "#e8d8c1",
+        "editor.selectionBackground": "#333333ff",
+        "editor.lineHighlightBackground": "#222222",
+        "editorLineNumber.activeForeground": "#e8d8c1",
+        "editorLineNumber.foreground": "#555555",
+
+        "tab.activeBackground": "#1a1a1a",
+        "tab.activeForeground": "#e8d8c1",
+        "tab.activeBorder": "#e8d8c1",
+        "tab.inactiveBackground": "#141414",
+        "tab.inactiveForeground": "#b0a493",
+        "titleBar.activeBackground": "#141414",
+        "titleBar.activeForeground": "#e8d8c1",
+
+        "statusBar.background": "#141414",
+        "statusBar.foreground": "#e8d8c1",
+        "statusBar.border": "#262626"
+    },
+    "gitlens.ai.model": "vscode",
+    "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+    "workbench.colorTheme": "Dark Modern"
+}

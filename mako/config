@@ -1,0 +1,11 @@
+font=FiraCode Nerd Font 11
+background-color=#1a1a1af2
+text-color=#d4d4d4ff
+
+border-size=2
+border-color=#e8d8c1ff
+border-radius=12
+
+progress-color=#b0a493ff
+
+default-timeout=5000

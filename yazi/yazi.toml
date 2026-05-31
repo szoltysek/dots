@@ -1,0 +1,26 @@
+[plugin]
+prepend_previewers = [
+  { mime = "image/*", run = "ueberzug" }
+]
+
+
+[keymap]
+[[manager.prepend_keymap]]
+on   = [ "<Enter>" ]
+run  = "plugin smart-enter"
+desc = "Enter the child directory, or open the file"
+
+[[manager.prepend_keymap]]
+on   = [ "f", "f" ]
+run  = "plugin fr"
+desc = "Search files with fzf"
+
+[[manager.prepend_keymap]]
+on   = [ "e", "z" ]
+run  = "plugin eza-preview"
+desc = "Toggle eza preview"
+
+[preview]
+max_width = 1000
+max_height = 1000
+cache_dir = "~/.cache/yazi"
